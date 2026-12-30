@@ -16,7 +16,7 @@
         "@rpgjs/server": "4.3.0",
         "@rpgjs/standalone": "4.3.0",
         "@rpgjs/types": "4.0.5",
-        "socket.io-client": "4.7.4"
+        "socket.io-client": "4.8.4"
     },
     "devDependencies": {
         "@rpgjs/compiler": "4.3.0",
